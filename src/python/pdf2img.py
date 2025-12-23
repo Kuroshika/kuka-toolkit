@@ -1,3 +1,7 @@
+# pdf2img.py
+# auuthor: leih
+# 2025/12/23
+
 import os
 import sys
 import argparse
@@ -7,6 +11,9 @@ import pymupdf
 
 
 def pdf2img(pdf_path: str, output_dir: str, dpi: int = 200) -> int:
+    """
+    将PDF转换为图片
+    """
 
     try:
         if not os.path.exists(output_dir):
@@ -31,20 +38,25 @@ def pdf2img(pdf_path: str, output_dir: str, dpi: int = 200) -> int:
 
 
 if __name__ == "__main__":
+    # 参数解析
     parser = argparse.ArgumentParser(description="test")
-    parser.add_argument("--input", type=str, help="input files")
-    parser.add_argument("--dpi", type=int, default=200,required=False)
+    parser.add_argument("--input", type=str, help="input files")  # pdf文件路径
+    parser.add_argument("--dpi", type=int, default=200, required=False)  # 图片分辨率
     args = parser.parse_args()
 
+    # 获取参数
     input_path = getattr(args, "input", None)
     dpi = getattr(args, "dpi", 200)
 
+    # 获取文件名和工作目录
     filename = os.path.basename(input_path)
     basename = os.path.splitext(filename)[0]
     work_dir = os.path.dirname(input_path)
 
+    # 创建输出目录
     output_dir = os.path.join(work_dir, basename)
     if not os.path.exists(output_dir):
         os.mkdir(output_dir)
 
+    # 转换
     pdf2img(pdf_path=input_path, output_dir=output_dir, dpi=dpi)
