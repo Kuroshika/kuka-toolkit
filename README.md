@@ -12,9 +12,14 @@ Windows 10/11
 
 ```
 git clone <仓库地址>
+
+
+cd qyzh-k-toolkit # 进入目录运行setup批处理文件，或者也可以在文件夹中双击setup.bat
+.\setup.bat 
+
 ```
 
-双击setup.bat
+
 
 
 ## 使用
