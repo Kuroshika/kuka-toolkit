@@ -2,8 +2,16 @@
 一些常用工具
 ## 环境
 Windows 10/11
+
+## 内置工具
+- pdf转图片工具
+- todo：待添加
+
+
 ## 安装
 将工具放在到任意目录后，双击setup.bat，会把bin目录加载到系统环境变量PATH中
+
+
 ## 使用
 ### pdf转图片工具
 ![打开终端示例](./resource/images/image.png)
