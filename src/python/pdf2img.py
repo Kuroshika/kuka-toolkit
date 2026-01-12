@@ -1,9 +1,8 @@
 # pdf2img.py
-# auuthor: leih
+# author: leih
 # 2025/12/23
 
 import os
-import sys
 import argparse
 
 from tqdm import tqdm
